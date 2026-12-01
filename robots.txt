@@ -1,0 +1,11 @@
+# Robots.txt for Sakthi S Portfolio
+# https://github.com/sakthi16s
+
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap://github.com/sakthi16s
+
+# Crawl-delay
+Crawl-delay: 1
